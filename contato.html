@@ -1,0 +1,414 @@
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+#phone ::-webkit-scrollbar{display:none}
+#phone *{box-sizing:border-box}
+.chip-active{background:#1E1E6B!important;color:white!important}
+.chip-inactive{background:#ECEEFF!important;color:#1E1E6B!important}
+</style>
+
+<div style="padding:1rem 0;font-family:'Plus Jakarta Sans',sans-serif;">
+
+<div style="display:flex;gap:8px;justify-content:center;margin-bottom:20px;flex-wrap:wrap;">
+  <button onclick="nav(0)" id="t0" style="padding:8px 22px;border-radius:100px;border:2px solid #1E1E6B;background:#1E1E6B;color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;cursor:pointer;">
+    <i class="ti ti-home" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"></i>Home
+  </button>
+  <button onclick="nav(1)" id="t1" style="padding:8px 22px;border-radius:100px;border:2px solid #1E1E6B;background:transparent;color:#1E1E6B;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;cursor:pointer;">
+    <i class="ti ti-book" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"></i>Curso
+  </button>
+  <button onclick="nav(2)" id="t2" style="padding:8px 22px;border-radius:100px;border:2px solid #1E1E6B;background:transparent;color:#1E1E6B;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;cursor:pointer;">
+    <i class="ti ti-mail" style="vertical-align:-2px;margin-right:5px;" aria-hidden="true"></i>Contato
+  </button>
+</div>
+
+<div style="display:flex;justify-content:center;">
+<div id="phone" style="width:360px;height:780px;border-radius:44px;border:10px solid #0A0A1A;background:#F0F2FF;overflow:hidden;position:relative;">
+
+  <div style="height:30px;background:#1E1E6B;display:flex;align-items:center;justify-content:space-between;padding:0 20px;position:relative;">
+    <div style="position:absolute;left:50%;transform:translateX(-50%);top:8px;width:70px;height:14px;background:#0A0A1A;border-radius:100px;"></div>
+    <span style="color:white;font-size:11px;font-weight:700;letter-spacing:.3px;">12:30</span>
+    <div style="display:flex;align-items:center;gap:5px;">
+      <i class="ti ti-wifi" style="color:white;font-size:12px;" aria-hidden="true"></i>
+      <i class="ti ti-battery" style="color:white;font-size:12px;" aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <!-- SCREEN 0: HOME -->
+  <div id="s0" style="position:absolute;top:30px;left:0;right:0;bottom:60px;overflow-y:auto;background:#F0F2FF;display:none;">
+
+    <div style="background:#1E1E6B;padding:11px 15px 13px;display:flex;align-items:center;justify-content:space-between;">
+      <button aria-label="Menu" style="background:none;border:none;cursor:pointer;padding:3px;display:flex;">
+        <i class="ti ti-menu-2" style="font-size:21px;color:white;" aria-hidden="true"></i>
+      </button>
+      <div style="display:flex;align-items:center;gap:6px;">
+        <div style="width:28px;height:28px;background:#FC6A03;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="ti ti-school" style="color:white;font-size:15px;" aria-hidden="true"></i>
+        </div>
+        <span style="color:white;font-family:'Sora',sans-serif;font-size:18px;font-weight:700;letter-spacing:-.5px;">Info<span style="color:#FC6A03;">Cursos</span></span>
+      </div>
+      <button aria-label="Login" style="background:none;border:none;cursor:pointer;padding:3px;display:flex;">
+        <i class="ti ti-user-circle" style="font-size:21px;color:white;" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div style="background:#1E1E6B;padding:18px 15px 26px;">
+      <p style="color:#00D4A8;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin:0 0 7px;">Plataforma de Ensino Online</p>
+      <h1 style="color:white;font-family:'Sora',sans-serif;font-size:21px;font-weight:700;margin:0 0 7px;line-height:1.35;">Aprenda. Evolua.<br>Conquiste.</h1>
+      <p style="color:rgba(255,255,255,.65);font-size:12px;margin:0 0 14px;line-height:1.5;">+200 cursos para acelerar sua carreira no mercado tech.</p>
+      <div style="background:white;border-radius:10px;padding:9px 13px;display:flex;align-items:center;gap:7px;">
+        <i class="ti ti-search" style="color:#aaa;font-size:16px;" aria-hidden="true"></i>
+        <span style="color:#ccc;font-size:13px;">Buscar cursos...</span>
+      </div>
+    </div>
+
+    <div style="background:white;padding:13px 15px 10px;">
+      <p style="font-size:12px;font-weight:700;color:#1a1a2e;margin:0 0 9px;text-transform:uppercase;letter-spacing:.5px;">Categorias</p>
+      <div style="display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;">
+        <span style="padding:6px 13px;border-radius:100px;background:#1E1E6B;color:white;font-size:11px;font-weight:700;white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:5px;flex-shrink:0;">
+          <i class="ti ti-code" style="font-size:13px;" aria-hidden="true"></i>Tech
+        </span>
+        <span style="padding:6px 13px;border-radius:100px;background:#ECEEFF;color:#1E1E6B;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:5px;flex-shrink:0;">
+          <i class="ti ti-palette" style="font-size:13px;" aria-hidden="true"></i>Design
+        </span>
+        <span style="padding:6px 13px;border-radius:100px;background:#ECEEFF;color:#1E1E6B;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:5px;flex-shrink:0;">
+          <i class="ti ti-briefcase" style="font-size:13px;" aria-hidden="true"></i>Negócios
+        </span>
+        <span style="padding:6px 13px;border-radius:100px;background:#ECEEFF;color:#1E1E6B;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:5px;flex-shrink:0;">
+          <i class="ti ti-device-mobile" style="font-size:13px;" aria-hidden="true"></i>Mobile
+        </span>
+        <span style="padding:6px 13px;border-radius:100px;background:#ECEEFF;color:#1E1E6B;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:5px;flex-shrink:0;">
+          <i class="ti ti-robot" style="font-size:13px;" aria-hidden="true"></i>IA
+        </span>
+      </div>
+    </div>
+
+    <div style="padding:14px 15px 16px;background:#F0F2FF;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0;text-transform:uppercase;letter-spacing:.5px;">Em Destaque</p>
+        <span onclick="nav(1)" style="font-size:12px;color:#1E1E6B;font-weight:700;cursor:pointer;">Ver todos <i class="ti ti-arrow-right" style="font-size:12px;" aria-hidden="true"></i></span>
+      </div>
+
+      <div onclick="nav(1)" style="background:white;border-radius:14px;overflow:hidden;margin-bottom:11px;cursor:pointer;border:1.5px solid #DDDFF5;">
+        <div style="height:100px;background:#3D3D9B;display:flex;align-items:center;justify-content:center;position:relative;">
+          <i class="ti ti-terminal-2" style="color:rgba(255,255,255,.8);font-size:48px;" aria-hidden="true"></i>
+          <div style="position:absolute;top:8px;right:8px;background:#FC6A03;color:white;font-size:9px;font-weight:800;padding:3px 8px;border-radius:100px;letter-spacing:.5px;">DESTAQUE</div>
+          <div style="position:absolute;bottom:7px;left:8px;background:rgba(0,0,0,.45);color:white;font-size:10px;padding:2px 8px;border-radius:6px;display:flex;align-items:center;gap:4px;">
+            <i class="ti ti-clock" style="font-size:10px;" aria-hidden="true"></i>40h
+          </div>
+        </div>
+        <div style="padding:11px;">
+          <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0 0 3px;line-height:1.3;">Python para Data Science</p>
+          <p style="font-size:11px;color:#999;margin:0 0 8px;">Prof. Ana Ferreira</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div style="display:flex;align-items:center;gap:2px;">
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <span style="font-size:10px;color:#aaa;margin-left:3px;">4.9 (320)</span>
+            </div>
+            <span style="font-size:15px;font-weight:800;color:#1E1E6B;">R$ 197</span>
+          </div>
+        </div>
+      </div>
+
+      <div onclick="nav(1)" style="background:white;border-radius:14px;overflow:hidden;cursor:pointer;border:1.5px solid #DDDFF5;margin-bottom:11px;">
+        <div style="height:100px;background:#0D6B52;display:flex;align-items:center;justify-content:center;position:relative;">
+          <i class="ti ti-device-mobile" style="color:rgba(255,255,255,.8);font-size:48px;" aria-hidden="true"></i>
+          <div style="position:absolute;top:8px;right:8px;background:#00C2A8;color:white;font-size:9px;font-weight:800;padding:3px 8px;border-radius:100px;letter-spacing:.5px;">NOVO</div>
+          <div style="position:absolute;bottom:7px;left:8px;background:rgba(0,0,0,.45);color:white;font-size:10px;padding:2px 8px;border-radius:6px;display:flex;align-items:center;gap:4px;">
+            <i class="ti ti-clock" style="font-size:10px;" aria-hidden="true"></i>52h
+          </div>
+        </div>
+        <div style="padding:11px;">
+          <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0 0 3px;">React Native do Zero</p>
+          <p style="font-size:11px;color:#999;margin:0 0 8px;">Prof. Carlos Mendes</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div style="display:flex;align-items:center;gap:2px;">
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <i class="ti ti-star" style="color:#F59E0B;font-size:12px;" aria-hidden="true"></i>
+              <span style="font-size:10px;color:#aaa;margin-left:3px;">4.7 (188)</span>
+            </div>
+            <span style="font-size:15px;font-weight:800;color:#1E1E6B;">R$ 247</span>
+          </div>
+        </div>
+      </div>
+
+      <div onclick="nav(2)" style="background:#FC6A03;border-radius:14px;padding:13px 15px;display:flex;align-items:center;gap:12px;cursor:pointer;">
+        <i class="ti ti-tag" style="color:white;font-size:28px;flex-shrink:0;" aria-hidden="true"></i>
+        <div>
+          <p style="color:white;font-size:12px;font-weight:800;margin:0 0 2px;">Semana de Promoções!</p>
+          <p style="color:rgba(255,255,255,.85);font-size:11px;margin:0;">Até 60% off — Entre em contato</p>
+        </div>
+        <i class="ti ti-chevron-right" style="color:white;font-size:16px;margin-left:auto;" aria-hidden="true"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 1: COURSE DETAIL -->
+  <div id="s1" style="position:absolute;top:30px;left:0;right:0;bottom:60px;overflow-y:auto;background:#F0F2FF;display:none;">
+
+    <div style="background:#1E1E6B;padding:11px 15px 13px;display:flex;align-items:center;justify-content:space-between;">
+      <button onclick="nav(0)" aria-label="Voltar" style="background:none;border:none;cursor:pointer;padding:3px;display:flex;">
+        <i class="ti ti-arrow-left" style="font-size:21px;color:white;" aria-hidden="true"></i>
+      </button>
+      <span style="color:white;font-family:'Sora',sans-serif;font-size:15px;font-weight:700;">Detalhes do Curso</span>
+      <button aria-label="Favoritar" style="background:none;border:none;cursor:pointer;padding:3px;display:flex;">
+        <i class="ti ti-heart" style="font-size:21px;color:white;" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div style="height:175px;background:#3D3D9B;display:flex;align-items:center;justify-content:center;position:relative;">
+      <i class="ti ti-terminal-2" style="color:rgba(255,255,255,.75);font-size:85px;" aria-hidden="true"></i>
+      <div style="position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.35);padding:8px 14px;display:flex;gap:6px;">
+        <span style="background:#1E1E6B;color:white;font-size:9px;font-weight:800;padding:3px 9px;border-radius:100px;letter-spacing:.5px;">TECNOLOGIA</span>
+        <span style="background:#FC6A03;color:white;font-size:9px;font-weight:800;padding:3px 9px;border-radius:100px;letter-spacing:.5px;">DESTAQUE</span>
+      </div>
+    </div>
+
+    <div style="background:white;padding:15px;margin-bottom:6px;">
+      <h2 style="font-family:'Sora',sans-serif;font-size:18px;font-weight:700;color:#1a1a2e;margin:0 0 4px;line-height:1.3;">Python para Data Science</h2>
+      <p style="font-size:12px;color:#888;margin:0 0 10px;">Prof. Ana Ferreira</p>
+      <div style="display:flex;align-items:center;gap:3px;margin-bottom:13px;">
+        <i class="ti ti-star" style="color:#F59E0B;font-size:13px;" aria-hidden="true"></i>
+        <i class="ti ti-star" style="color:#F59E0B;font-size:13px;" aria-hidden="true"></i>
+        <i class="ti ti-star" style="color:#F59E0B;font-size:13px;" aria-hidden="true"></i>
+        <i class="ti ti-star" style="color:#F59E0B;font-size:13px;" aria-hidden="true"></i>
+        <i class="ti ti-star" style="color:#F59E0B;font-size:13px;" aria-hidden="true"></i>
+        <span style="font-size:12px;color:#555;margin-left:3px;font-weight:700;">4.9</span>
+        <span style="font-size:11px;color:#bbb;">(320 alunos)</span>
+      </div>
+      <div style="display:flex;background:#F0F2FF;border-radius:12px;overflow:hidden;">
+        <div style="flex:1;padding:11px 8px;text-align:center;">
+          <p style="font-size:17px;font-weight:800;color:#1E1E6B;margin:0;font-family:'Sora',sans-serif;">40h</p>
+          <p style="font-size:9px;color:#999;margin:0;text-transform:uppercase;letter-spacing:.4px;">Carga Horária</p>
+        </div>
+        <div style="width:1px;background:#DDE0F5;margin:8px 0;"></div>
+        <div style="flex:1;padding:11px 8px;text-align:center;">
+          <p style="font-size:17px;font-weight:800;color:#1E1E6B;margin:0;font-family:'Sora',sans-serif;">12</p>
+          <p style="font-size:9px;color:#999;margin:0;text-transform:uppercase;letter-spacing:.4px;">Módulos</p>
+        </div>
+        <div style="width:1px;background:#DDE0F5;margin:8px 0;"></div>
+        <div style="flex:1;padding:11px 8px;text-align:center;">
+          <p style="font-size:17px;font-weight:800;color:#1E1E6B;margin:0;font-family:'Sora',sans-serif;">Cert.</p>
+          <p style="font-size:9px;color:#999;margin:0;text-transform:uppercase;letter-spacing:.4px;">Incluído</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:white;padding:15px;margin-bottom:6px;">
+      <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0 0 7px;text-transform:uppercase;letter-spacing:.5px;">Descrição</p>
+      <p style="font-size:12px;color:#555;line-height:1.65;margin:0;">Domine Python para Ciência de Dados com projetos reais. Aprenda análise com Pandas, visualização com Matplotlib e machine learning com Scikit-Learn. Ideal para iniciantes e intermediários.</p>
+    </div>
+
+    <div style="background:white;padding:15px;margin-bottom:6px;">
+      <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0 0 11px;text-transform:uppercase;letter-spacing:.5px;">Ementa do Curso</p>
+
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #F0F2FF;">
+        <div style="width:32px;height:32px;border-radius:9px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <span style="color:#1E1E6B;font-size:12px;font-weight:800;">01</span>
+        </div>
+        <div style="flex:1;"><p style="font-size:10px;color:#bbb;margin:0;">Módulo 1</p><p style="font-size:12px;font-weight:600;color:#1a1a2e;margin:0;">Introdução ao Python</p></div>
+        <span style="font-size:11px;color:#888;background:#F0F2FF;padding:2px 8px;border-radius:6px;">3h</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #F0F2FF;">
+        <div style="width:32px;height:32px;border-radius:9px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <span style="color:#1E1E6B;font-size:12px;font-weight:800;">02</span>
+        </div>
+        <div style="flex:1;"><p style="font-size:10px;color:#bbb;margin:0;">Módulo 2</p><p style="font-size:12px;font-weight:600;color:#1a1a2e;margin:0;">Pandas e NumPy</p></div>
+        <span style="font-size:11px;color:#888;background:#F0F2FF;padding:2px 8px;border-radius:6px;">6h</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #F0F2FF;">
+        <div style="width:32px;height:32px;border-radius:9px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <span style="color:#1E1E6B;font-size:12px;font-weight:800;">03</span>
+        </div>
+        <div style="flex:1;"><p style="font-size:10px;color:#bbb;margin:0;">Módulo 3</p><p style="font-size:12px;font-weight:600;color:#1a1a2e;margin:0;">Visualização de Dados</p></div>
+        <span style="font-size:11px;color:#888;background:#F0F2FF;padding:2px 8px;border-radius:6px;">4h</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #F0F2FF;">
+        <div style="width:32px;height:32px;border-radius:9px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <span style="color:#1E1E6B;font-size:12px;font-weight:800;">04</span>
+        </div>
+        <div style="flex:1;"><p style="font-size:10px;color:#bbb;margin:0;">Módulo 4</p><p style="font-size:12px;font-weight:600;color:#1a1a2e;margin:0;">Machine Learning</p></div>
+        <span style="font-size:11px;color:#888;background:#F0F2FF;padding:2px 8px;border-radius:6px;">10h</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;">
+        <div style="width:32px;height:32px;border-radius:9px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <span style="color:#1E1E6B;font-size:12px;font-weight:800;">05</span>
+        </div>
+        <div style="flex:1;"><p style="font-size:10px;color:#bbb;margin:0;">Módulo 5</p><p style="font-size:12px;font-weight:600;color:#1a1a2e;margin:0;">Projetos Práticos Reais</p></div>
+        <span style="font-size:11px;color:#888;background:#F0F2FF;padding:2px 8px;border-radius:6px;">8h</span>
+      </div>
+    </div>
+
+    <div style="background:white;padding:15px;margin-bottom:8px;">
+      <p style="font-size:11px;color:#bbb;margin:0 0 2px;text-transform:uppercase;letter-spacing:.5px;">Investimento</p>
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px;">
+        <span style="font-size:12px;color:#ddd;text-decoration:line-through;">R$ 397</span>
+        <span style="background:#E8F5E8;color:#2E7D32;font-size:10px;font-weight:800;padding:2px 8px;border-radius:6px;">-50% OFF</span>
+      </div>
+      <p style="font-family:'Sora',sans-serif;font-size:28px;font-weight:800;color:#1E1E6B;margin:0 0 13px;line-height:1;">R$ 197<span style="font-size:12px;font-weight:400;color:#bbb;"> pagamento único</span></p>
+      <button onclick="nav(2)" style="width:100%;padding:14px;background:#FC6A03;border:none;border-radius:13px;color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:800;cursor:pointer;margin-bottom:7px;display:flex;align-items:center;justify-content:center;gap:7px;">
+        <i class="ti ti-school" style="font-size:17px;" aria-hidden="true"></i>Matricular-se Agora
+      </button>
+      <button onclick="nav(0)" style="width:100%;padding:12px;background:white;border:2px solid #1E1E6B;border-radius:13px;color:#1E1E6B;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px;">
+        <i class="ti ti-player-play" style="font-size:15px;" aria-hidden="true"></i>Assistir Aula Grátis
+      </button>
+      <div style="display:flex;justify-content:center;gap:16px;margin-top:11px;">
+        <span style="font-size:10px;color:#999;display:flex;align-items:center;gap:4px;">
+          <i class="ti ti-shield-check" style="color:#2E7D32;font-size:13px;" aria-hidden="true"></i>7 dias de garantia
+        </span>
+        <span style="font-size:10px;color:#999;display:flex;align-items:center;gap:4px;">
+          <i class="ti ti-certificate" style="color:#FC6A03;font-size:13px;" aria-hidden="true"></i>Certificado incluso
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: CONTACT -->
+  <div id="s2" style="position:absolute;top:30px;left:0;right:0;bottom:60px;overflow-y:auto;background:#F0F2FF;display:block;">
+
+    <div style="background:#1E1E6B;padding:11px 15px 13px;display:flex;align-items:center;justify-content:space-between;">
+      <button onclick="nav(0)" aria-label="Voltar" style="background:none;border:none;cursor:pointer;padding:3px;display:flex;">
+        <i class="ti ti-arrow-left" style="font-size:21px;color:white;" aria-hidden="true"></i>
+      </button>
+      <span style="color:white;font-family:'Sora',sans-serif;font-size:15px;font-weight:700;">Contato</span>
+      <div style="width:27px;"></div>
+    </div>
+
+    <div style="background:#1E1E6B;padding:18px 15px 34px;text-align:center;">
+      <div style="width:64px;height:64px;background:rgba(255,255,255,.12);border-radius:20px;display:flex;align-items:center;justify-content:center;margin:0 auto 11px;">
+        <i class="ti ti-headset" style="color:white;font-size:32px;" aria-hidden="true"></i>
+      </div>
+      <p style="color:white;font-family:'Sora',sans-serif;font-size:19px;font-weight:700;margin:0 0 4px;">Fale Conosco</p>
+      <p style="color:rgba(255,255,255,.65);font-size:12px;margin:0;">Retornamos em até 24 horas</p>
+    </div>
+
+    <div style="background:white;border-radius:22px 22px 0 0;margin-top:-18px;padding:18px 15px;min-height:100%;">
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:18px;">
+        <div style="background:#ECEEFF;border-radius:13px;padding:12px;display:flex;align-items:center;gap:9px;">
+          <div style="width:32px;height:32px;background:#1E1E6B;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <i class="ti ti-mail" style="color:white;font-size:15px;" aria-hidden="true"></i>
+          </div>
+          <div><p style="font-size:9px;color:#999;margin:0;text-transform:uppercase;letter-spacing:.4px;">E-mail</p><p style="font-size:10px;font-weight:700;color:#1E1E6B;margin:0;">info@infocursos</p></div>
+        </div>
+        <div style="background:#FFF3EC;border-radius:13px;padding:12px;display:flex;align-items:center;gap:9px;">
+          <div style="width:32px;height:32px;background:#FC6A03;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <i class="ti ti-phone" style="color:white;font-size:15px;" aria-hidden="true"></i>
+          </div>
+          <div><p style="font-size:9px;color:#999;margin:0;text-transform:uppercase;letter-spacing:.4px;">Telefone</p><p style="font-size:10px;font-weight:700;color:#FC6A03;margin:0;">(17) 99999-0000</p></div>
+        </div>
+      </div>
+
+      <p style="font-size:13px;font-weight:700;color:#1a1a2e;margin:0 0 13px;text-transform:uppercase;letter-spacing:.5px;">Envie sua mensagem</p>
+
+      <div style="margin-bottom:10px;">
+        <label style="font-size:10px;font-weight:700;color:#666;display:block;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px;">Nome completo</label>
+        <div style="background:#F8F9FF;border:1.5px solid #E5E7F0;border-radius:11px;padding:10px 13px;display:flex;align-items:center;gap:7px;">
+          <i class="ti ti-user" style="color:#ccc;font-size:15px;" aria-hidden="true"></i>
+          <span style="font-size:12px;color:#ccc;">Seu nome completo</span>
+        </div>
+      </div>
+      <div style="margin-bottom:10px;">
+        <label style="font-size:10px;font-weight:700;color:#666;display:block;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px;">E-mail</label>
+        <div style="background:#F8F9FF;border:1.5px solid #E5E7F0;border-radius:11px;padding:10px 13px;display:flex;align-items:center;gap:7px;">
+          <i class="ti ti-mail" style="color:#ccc;font-size:15px;" aria-hidden="true"></i>
+          <span style="font-size:12px;color:#ccc;">seu@email.com</span>
+        </div>
+      </div>
+      <div style="margin-bottom:10px;">
+        <label style="font-size:10px;font-weight:700;color:#666;display:block;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px;">Assunto</label>
+        <div style="background:#F8F9FF;border:1.5px solid #E5E7F0;border-radius:11px;padding:10px 13px;">
+          <span style="font-size:12px;color:#ccc;">Ex: Dúvida sobre matrícula</span>
+        </div>
+      </div>
+      <div style="margin-bottom:16px;">
+        <label style="font-size:10px;font-weight:700;color:#666;display:block;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px;">Mensagem</label>
+        <div style="background:#F8F9FF;border:1.5px solid #E5E7F0;border-radius:11px;padding:10px 13px;height:70px;">
+          <span style="font-size:12px;color:#ccc;">Escreva sua mensagem aqui...</span>
+        </div>
+      </div>
+
+      <button style="width:100%;padding:13px;background:#1E1E6B;border:none;border-radius:13px;color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:800;cursor:pointer;margin-bottom:18px;display:flex;align-items:center;justify-content:center;gap:7px;">
+        <i class="ti ti-send" style="font-size:16px;" aria-hidden="true"></i>Enviar Mensagem
+      </button>
+
+      <p style="font-size:10px;color:#bbb;text-align:center;margin:0 0 11px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;">Redes Sociais</p>
+      <div style="display:flex;justify-content:center;gap:11px;margin-bottom:18px;">
+        <div style="width:42px;height:42px;border-radius:12px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;cursor:pointer;border:1.5px solid #DDE0FF;">
+          <i class="ti ti-brand-instagram" style="color:#1E1E6B;font-size:19px;" aria-label="Instagram"></i>
+        </div>
+        <div style="width:42px;height:42px;border-radius:12px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;cursor:pointer;border:1.5px solid #DDE0FF;">
+          <i class="ti ti-brand-youtube" style="color:#1E1E6B;font-size:19px;" aria-label="YouTube"></i>
+        </div>
+        <div style="width:42px;height:42px;border-radius:12px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;cursor:pointer;border:1.5px solid #DDE0FF;">
+          <i class="ti ti-brand-whatsapp" style="color:#1E1E6B;font-size:19px;" aria-label="WhatsApp"></i>
+        </div>
+        <div style="width:42px;height:42px;border-radius:12px;background:#ECEEFF;display:flex;align-items:center;justify-content:center;cursor:pointer;border:1.5px solid #DDE0FF;">
+          <i class="ti ti-brand-linkedin" style="color:#1E1E6B;font-size:19px;" aria-label="LinkedIn"></i>
+        </div>
+      </div>
+
+      <div style="background:#F8F9FF;border-radius:13px;padding:13px;display:flex;gap:11px;align-items:flex-start;">
+        <div style="width:32px;height:32px;background:#FC6A03;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;">
+          <i class="ti ti-map-pin" style="color:white;font-size:15px;" aria-hidden="true"></i>
+        </div>
+        <div>
+          <p style="font-size:11px;font-weight:800;color:#1a1a2e;margin:0 0 3px;text-transform:uppercase;letter-spacing:.4px;">Endereço</p>
+          <p style="font-size:12px;color:#666;margin:0;line-height:1.6;">Av. Educação, 1000 — Centro<br>Jales – SP, CEP 15700-000</p>
+        </div>
+      </div>
+      <div style="height:14px;"></div>
+    </div>
+  </div>
+
+  <!-- BOTTOM NAV BAR -->
+  <div style="position:absolute;bottom:0;left:0;right:0;height:60px;background:white;border-top:1.5px solid #ECEEFF;display:flex;align-items:center;">
+    <div onclick="nav(0)" id="n0" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;padding:6px 0;height:100%;">
+      <i class="ti ti-home" style="font-size:21px;color:#1E1E6B;" aria-label="Home"></i>
+      <span style="font-size:9px;font-weight:800;color:#1E1E6B;letter-spacing:.3px;text-transform:uppercase;">Home</span>
+    </div>
+    <div onclick="nav(1)" id="n1" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;padding:6px 0;height:100%;">
+      <i class="ti ti-book" style="font-size:21px;color:#bbb;" aria-label="Cursos"></i>
+      <span style="font-size:9px;font-weight:500;color:#bbb;letter-spacing:.3px;text-transform:uppercase;">Cursos</span>
+    </div>
+    <div onclick="nav(2)" id="n2" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;padding:6px 0;height:100%;">
+      <i class="ti ti-mail" style="font-size:21px;color:#bbb;" aria-label="Contato"></i>
+      <span style="font-size:9px;font-weight:500;color:#bbb;letter-spacing:.3px;text-transform:uppercase;">Contato</span>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;padding:6px 0;height:100%;">
+      <i class="ti ti-user" style="font-size:21px;color:#bbb;" aria-label="Perfil"></i>
+      <span style="font-size:9px;font-weight:500;color:#bbb;letter-spacing:.3px;text-transform:uppercase;">Perfil</span>
+    </div>
+  </div>
+
+</div>
+</div>
+
+</div>
+
+<script>
+function nav(idx){
+if(idx===0){window.location="index.html";return;}
+if(idx===1){window.location="curso.html";return;}
+if(idx===2){window.location="contato.html";return;}
+
+  for(var i=0;i<3;i++){
+    var s=document.getElementById('s'+i);
+    var t=document.getElementById('t'+i);
+    var n=document.getElementById('n'+i);
+    if(s)s.style.display=i===idx?'block':'none';
+    if(t){t.style.background=i===idx?'#1E1E6B':'transparent';t.style.color=i===idx?'white':'#1E1E6B';}
+    if(n){
+      var ni=n.querySelector('i');var ns=n.querySelector('span');
+      if(ni)ni.style.color=i===idx?'#1E1E6B':'#bbb';
+      if(ns){ns.style.color=i===idx?'#1E1E6B':'#bbb';ns.style.fontWeight=i===idx?'800':'500';}
+    }
+  }
+}
+</script>
